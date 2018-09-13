@@ -9,4 +9,5 @@
 * no one can delete other's one items, every user can delete only their items.
 * **NOTE** : if you are not familiar with NodeJS, the first thing to do is to open package.json file and install the modules recquired for this project, modules are written inside the file.
 **example**: `npm install express`
-* the todos added are saved in a json file, it has the role of a database ( next step is to save items on a mango database )
+* the todos added are saved in a json file, it has the role of a database ( next step is to save items on a mango database ).
+* i added the Awesomplete library to auto complete some usual todos to facilitate the task.
